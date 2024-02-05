@@ -1,2 +1,1 @@
 # Authentication Toolkit
-`npm i`
